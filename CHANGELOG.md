@@ -2,6 +2,14 @@
 
 All notable changes to Octet Browser are listed here. Each version's files are on the [Releases](https://github.com/octetproof/octet-browser/releases) page, and the [docs](https://octetproof.com/docs/browser/) describe every option.
 
+## [1.11.0]
+
+Nothing changes in how you call Octet: the challenge, the verdict reply and the token are the same as in 1.10.0. Update the collector and your edge when convenient.
+
+- **The collector uses the location permission your site already has.** When the user has already allowed your site to use their location, the collector reads it. On phones it also reads the motion sensors where the browser allows it without asking. It never shows a permission prompt on its own.
+- **New collector option `ask` and function `requestPermissions()`, both optional.** To let the collector show the browser's location prompt, and the motion prompt iPhones need, pass `ask: { location: true, motion: true }` to `start()` or `verify()`. The prompts then appear on the user's next tap or click on your page, and the answer applies to the next check. To prompt from your own button instead, call `octet.requestPermissions()` in its click handler, before `start()`.
+- The collector file is about 30 KB larger.
+
 ## [1.10.0]
 
 Nothing changes in how you call Octet: the challenge, the verdict reply and the token are the same as in 1.9.1. Update the collector and your edge when convenient.
