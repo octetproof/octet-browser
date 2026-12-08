@@ -2,6 +2,15 @@
 
 All notable changes to Octet Browser are listed here. Each version's files are on the [Releases](https://github.com/octetproof/octet-browser/releases) page, and the [docs](https://octetproof.com/docs/browser/) describe every option.
 
+## [1.12.1]
+
+Nothing changes in how you call Octet: the challenge, the verdict reply and the token are the same as in 1.11.0. Update the collector and your edge when convenient.
+
+- **The collector reads the location over the whole check.** When the user has already allowed your site to use their location, the collector now keeps reading it for as long as the rest of the check runs, instead of once. This adds no time to the check. It still never shows a permission prompt unless you set `ask` or call `requestPermissions()`.
+- **Your edge can pass a verdict read on to Octet.** Your backend can call `GET /v1/verdict/:ref` on your own edge, with the same read token, and the edge forwards it to Octet.
+- **From 7 January 2027 the transparency log also records licence-list entries.** Verify with octet-verify 1.13.0 or later, because older versions refuse them and a release check will fail.
+- The collector file is about 15 KB larger.
+
 ## [1.11.0]
 
 Nothing changes in how you call Octet: the challenge, the verdict reply and the token are the same as in 1.10.0. Update the collector and your edge when convenient.
