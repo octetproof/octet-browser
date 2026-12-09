@@ -181,7 +181,7 @@ release yourself, download its files into one directory and run
 ([cosign](https://docs.sigstore.dev/cosign/system_config/installation/)):
 
 ```sh
-V=v1.12.2
+V=v1.12.3
 IDENTITY="https://github.com/octetproof/octet-browser/.github/workflows/sign-release.yml@refs/tags/$V"
 cosign verify-blob --signature SHA256SUMS.sig --certificate SHA256SUMS.pem \
   --certificate-identity "$IDENTITY" \
