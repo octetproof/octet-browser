@@ -2,6 +2,12 @@
 
 All notable changes to Octet Browser are listed here. Each version's files are on the [Releases](https://github.com/octetproof/octet-browser/releases) page, and the [docs](https://octetproof.com/docs/browser/) describe every option.
 
+## [1.12.2]
+
+- **Device position, per licence.** Your backend can ask Octet for the device's position in one session, with `"location": true` on `POST /v1/challenge`. That session's verdict reply then carries `location`, and its token is version 5. The coordinates and their accuracy come only when Octet's spoofing check passed (`check` is `clean`). Otherwise `location` carries `check` alone. Octet turns this on per licence, so ask us to enable it. Sessions that don't ask get the same verdict and token as before. See [Device Position](https://octetproof.com/docs/browser/integration/device-position/).
+- **Verify version 5 tokens with octet-verify 1.14.0 or later.**
+- No collector change. Update your edge when convenient.
+
 ## [1.12.1]
 
 Nothing changes in how you call Octet: the challenge, the verdict reply and the token are the same as in 1.11.0. Update the collector and your edge when convenient.
