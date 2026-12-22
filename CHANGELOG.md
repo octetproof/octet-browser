@@ -2,6 +2,11 @@
 
 All notable changes to Octet Browser are listed here. Each version's files are on the [Releases](https://github.com/octetproof/octet-browser/releases) page, and the [docs](https://octetproof.com/docs/browser/) describe every option.
 
+## [1.12.4]
+
+- **Active devices in your usage.** Octet now counts the distinct browsers that pass a check on your site each month, so the portal can show your active devices. Nothing is sent or stored on the device for this, and verdicts and tokens are unchanged.
+- No collector change. No edge change needed.
+
 ## [1.12.3]
 
 - **Device position for every licence.** Any licence can now ask for the device's position in a session, with `"location": true` on `POST /v1/challenge`. You no longer need to ask us to enable it, and the challenge no longer answers `location_not_allowed`. Sessions that don't ask get the same verdict and token as before. See [Device Position](https://octetproof.com/docs/browser/integration/device-position/).
