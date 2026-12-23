@@ -2,6 +2,12 @@
 
 All notable changes to Octet Browser are listed here. Each version's files are on the [Releases](https://github.com/octetproof/octet-browser/releases) page, and the [docs](https://octetproof.com/docs/browser/) describe every option.
 
+## [1.12.6]
+
+- **Fewer false VPN or proxy alarms on phones.** Some honest visitors on mobile networks, T-Mobile US among them, were marked as masked. They now pass.
+- **Steadier Tor detection after a restart.** Octet recovers its list of Tor exits within minutes when a source is briefly unavailable.
+- The collector has a small fix. Updating it is optional, because Octet's servers apply the fix either way. No edge change needed.
+
 ## [1.12.5]
 
 - **iCloud Private Relay users stay unmasked.** Octet now refreshes Apple's list of Private Relay addresses every day, so a visitor using Private Relay is no longer read as using a VPN when Apple adds new relay addresses.
