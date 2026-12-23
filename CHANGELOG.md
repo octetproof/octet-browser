@@ -2,6 +2,12 @@
 
 All notable changes to Octet Browser are listed here. Each version's files are on the [Releases](https://github.com/octetproof/octet-browser/releases) page, and the [docs](https://octetproof.com/docs/browser/) describe every option.
 
+## [1.12.5]
+
+- **iCloud Private Relay users stay unmasked.** Octet now refreshes Apple's list of Private Relay addresses every day, so a visitor using Private Relay is no longer read as using a VPN when Apple adds new relay addresses.
+- **Device position kept under 2 minutes, hard.** When you ask for the device's position, Octet now discards it no more than 2 minutes after receiving it, on every path, as the terms promise.
+- No collector change. No edge change needed.
+
 ## [1.12.4]
 
 - **Active devices in your usage.** Octet now counts the distinct browsers that pass a check on your site each month, so the portal can show your active devices. Nothing is sent or stored on the device for this, and verdicts and tokens are unchanged.

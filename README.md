@@ -35,8 +35,9 @@ Octet Browser returns a **verdict** for each session, with three fields:
 | `confidence` | From `0` to `1`: how certain Octet is of `country`. |
 | `alarm` | `none`, `low`, `medium` or `high`: how strongly the session's signals contradict `country` or suggest the connection is masked. |
 
-- **No prompts.** It never asks for permission to use location, camera, microphone or
-  notifications. Your users see nothing.
+- **No prompts by default.** It asks for location, and for motion on iPhones, only if you
+  set its `ask` option or call `requestPermissions()`. It never asks for camera,
+  microphone or notifications permission.
 - **First-party.** You serve the collector script from your own site, and it sends
   what it collects only to an edge you run on your own infrastructure.
 - **The browser never gets the verdict.** Your backend fetches it from Octet directly,
@@ -181,7 +182,7 @@ release yourself, download its files into one directory and run
 ([cosign](https://docs.sigstore.dev/cosign/system_config/installation/)):
 
 ```sh
-V=v1.12.4
+V=v1.12.5
 IDENTITY="https://github.com/octetproof/octet-browser/.github/workflows/sign-release.yml@refs/tags/$V"
 cosign verify-blob --signature SHA256SUMS.sig --certificate SHA256SUMS.pem \
   --certificate-identity "$IDENTITY" \
