@@ -2,6 +2,14 @@
 
 All notable changes to Octet Browser are listed here. Each version's files are on the [Releases](https://github.com/octetproof/octet-browser/releases) page, and the [docs](https://octetproof.com/docs/browser/) describe every option.
 
+## [1.12.7]
+
+- **People living abroad are no longer placed in the country they come from.** Some device settings show where a device was set up, which is often where its owner is from, not where they are. Octet no longer names a country from those settings alone. Someone from Iran who lives in Germany and uses a VPN was reported in Iran with a high alarm; they are now reported with their network's country and a medium alarm, and without a VPN they pass with no alarm. A device that really is in another country is still reported there.
+- **More precise borders.** Small territories, enclaves and border towns now get the right country, among them Vatican City, Gibraltar, Ceuta and Melilla, Baarle-Hertog, Büsingen, Campione d'Italia, Llívia and Point Roberts. Gibraltar is reported as its own country, GI.
+- **Overseas regions have their own country codes.** French Guiana (GF), Réunion (RE), Martinique (MQ), Guadeloupe (GP), Mayotte (YT), Bonaire, Sint Eustatius and Saba (BQ), Svalbard and Jan Mayen (SJ), Christmas Island (CX) and the Cocos (Keeling) Islands (CC) are reported with their own ISO 3166-1 code, as IP geolocation databases list them, instead of France, the Netherlands, Norway or Australia. If your rules compare the verdict's country with a list, add these codes where you need them.
+- **Disputed areas use ISO codes.** Crimea is reported as Ukraine (UA), the Golan Heights as Syria (SY) and Western Sahara as EH, as ISO 3166-1 and IP geolocation databases list them.
+- No collector change. No edge change needed.
+
 ## [1.12.6]
 
 - **Fewer false VPN or proxy alarms on phones.** Some honest visitors on mobile networks, T-Mobile US among them, were marked as masked. They now pass.
