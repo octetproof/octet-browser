@@ -2,6 +2,12 @@
 
 All notable changes to Octet Browser are listed here. Each version's files are on the [Releases](https://github.com/octetproof/octet-browser/releases) page, and the [docs](https://octetproof.com/docs/browser/) describe every option.
 
+## [1.12.8]
+
+- **Sign up and the portal are now on the Octet Account.** Sign up at [account.octetproof.com/signup?product=browser](https://account.octetproof.com/signup?product=browser), sign in at [account.octetproof.com/sign-in](https://account.octetproof.com/sign-in) and find the portal at [account.octetproof.com/portal/](https://account.octetproof.com/portal/). The old sign-up and portal links redirect there.
+- **Sanctions follow OFAC's comprehensive programmes.** Syria is no longer treated as an embargoed country, because OFAC revoked its Syria programme in 2025. Cuba, Iran, North Korea and the Crimea, Donetsk and Luhansk regions of Ukraine still are. Visitors linked to Syria now get fewer high alarms.
+- No collector change. No edge change needed.
+
 ## [1.12.7]
 
 - **People living abroad are no longer placed in the country they come from.** Some device settings show where a device was set up, which is often where its owner is from, not where they are. Octet no longer names a country from those settings alone. Someone from Iran who lives in Germany and uses a VPN was reported in Iran with a high alarm; they are now reported with their network's country and a medium alarm, and without a VPN they pass with no alarm. A device that really is in another country is still reported there.

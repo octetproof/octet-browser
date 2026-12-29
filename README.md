@@ -50,10 +50,13 @@ Octet Browser returns a **verdict** for each session, with three fields:
 Octet Browser is self-serve, and free for your first 1,000 active users each month,
 with no credit card ([pricing](https://octetproof.com/pricing/)):
 
-1. Sign up at [browser.octetproof.com/signup](https://browser.octetproof.com/signup/browser)
+1. Sign up for an Octet Account at
+   [account.octetproof.com/signup](https://account.octetproof.com/signup?product=browser)
    with your work email, and accept the Browser License Agreement.
 2. Octet emails you your licence token, the downloads and the quickstart.
-3. Add the licence token to your edge's configuration. In the Octet Portal, create the read
+3. Add the licence token to your edge's configuration. In the
+   [Octet Portal](https://account.octetproof.com/portal/) (sign in at
+   [account.octetproof.com/sign-in](https://account.octetproof.com/sign-in)), create the read
    tokens your backend uses.
 
 ## Downloads
@@ -182,7 +185,7 @@ release yourself, download its files into one directory and run
 ([cosign](https://docs.sigstore.dev/cosign/system_config/installation/)):
 
 ```sh
-V=v1.12.7
+V=v1.12.8
 IDENTITY="https://github.com/octetproof/octet-browser/.github/workflows/sign-release.yml@refs/tags/$V"
 cosign verify-blob --signature SHA256SUMS.sig --certificate SHA256SUMS.pem \
   --certificate-identity "$IDENTITY" \
