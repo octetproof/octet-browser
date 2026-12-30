@@ -2,6 +2,11 @@
 
 All notable changes to Octet Browser are listed here. Each version's files are on the [Releases](https://github.com/octetproof/octet-browser/releases) page, and the [docs](https://octetproof.com/docs/browser/) describe every option.
 
+## [1.12.9]
+
+- **Fewer false alarms when a phone changes network during a check.**
+- No collector change. No edge change needed.
+
 ## [1.12.8]
 
 - **Sign up and the portal are now on the Octet Account.** Sign up at [account.octetproof.com/signup?product=browser](https://account.octetproof.com/signup?product=browser), sign in at [account.octetproof.com/sign-in](https://account.octetproof.com/sign-in) and find the portal at [account.octetproof.com/portal/](https://account.octetproof.com/portal/). The old sign-up and portal links redirect there.
